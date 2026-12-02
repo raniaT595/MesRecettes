@@ -1,0 +1,4 @@
+1. Android Studio > File > Open > choisir le dossier MesRecettes
+2. Attendre la synchronisation Gradle (connexion Internet requise la 1re fois)
+   Si Android Studio propose une mise a jour d'Android Gradle Plugin, acceptez.
+3. Run (triangle vert). Compte de test : admin / 1234
